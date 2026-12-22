@@ -1,0 +1,2 @@
+# pinggame
+check your ping
